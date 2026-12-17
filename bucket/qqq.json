@@ -1,5 +1,5 @@
 {
-    "version": "1.3.2",
+    "version": "1.4.0",
     "description": "Command-line client and terminal UI (qqq ui) for QQQ applications, in one binary",
     "homepage": "https://git.kof22.com/QRun-IO/qqq-cli",
     "license": "Apache-2.0",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://git.kof22.com/QRun-IO/qqq-cli/releases/download/v1.3.2/qqq-windows-x64.exe",
-            "hash": "6e1e00183a4b91e965ac38d5409aa09c6bfaa582e1a24d12eee3f5742747b3a8"
+            "url": "https://git.kof22.com/QRun-IO/qqq-cli/releases/download/v1.4.0/qqq-windows-x64.exe",
+            "hash": "88fa9263f7645d45c9dfd820669fbe5db93daa2f0d33e24f1b5de961b7c7582b"
         }
     },
     "bin": [
